@@ -1,0 +1,60 @@
+.todoitems {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 0;
+    align-items: center;
+}
+
+.todoitems-container {
+    display: flex;
+}
+
+.todoitems-text {
+    padding-left: 16px;
+    color: #404040;
+    font-size: 22px;
+}
+
+.todoitems-crossicon {
+    cursor: pointer;
+    padding-right: 25px;
+}
+
+.line-through {
+    text-decoration: line-through solid #adadad 3px;
+}
+
+/* ================== Responsive Styles ================== */
+
+/* Tablets (<=1024px) */
+@media (max-width: 1024px) {
+    .todoitems-text {
+        font-size: 20px;
+    }
+}
+
+/* Mobile Landscape (<=768px) */
+@media (max-width: 768px) {
+    .todoitems {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .todoitems-text {
+        font-size: 18px;
+        padding-left: 12px;
+    }
+    .todoitems-crossicon {
+        padding-right: 15px;
+    }
+}
+
+/* Mobile Portrait (<=480px) */
+@media (max-width: 480px) {
+    .todoitems-text {
+        font-size: 16px;
+        padding-left: 8px;
+    }
+    .todoitems-crossicon {
+        padding-right: 10px;
+    }
+}
